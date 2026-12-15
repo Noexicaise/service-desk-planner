@@ -1,0 +1,2827 @@
+{
+  "year": 2027,
+  "source_file": "Calendar_2027.xlsm",
+  "technicians": [
+    {
+      "name": "Bolen Christophe",
+      "language": "FR",
+      "role": "AMG",
+      "source_sheet": "Bolen Christophe",
+      "active": true
+    },
+    {
+      "name": "Burhin Eric",
+      "language": "FR",
+      "role": "AMG",
+      "source_sheet": "Burhin Eric",
+      "active": true
+    },
+    {
+      "name": "Descamps Olivier",
+      "language": "FR",
+      "role": "AMG",
+      "source_sheet": "Descamps Olivier",
+      "active": true
+    },
+    {
+      "name": "Neerinckx Patrick",
+      "language": "FR",
+      "role": "AMG",
+      "source_sheet": "Neerinckx Patrick",
+      "active": true
+    },
+    {
+      "name": "Speliers Wesly",
+      "language": "NL",
+      "role": "AMG",
+      "source_sheet": "Speliers Wesly",
+      "active": true
+    },
+    {
+      "name": "Vlaeminck Marnix",
+      "language": "NL",
+      "role": "AMG",
+      "source_sheet": "Vlaeminck Marnix",
+      "active": true
+    },
+    {
+      "name": "Dardenne Marc",
+      "language": "FR",
+      "role": "AMG",
+      "source_sheet": "Dardenne Marc",
+      "active": true
+    },
+    {
+      "name": "Andre Raphaël",
+      "language": "FR",
+      "role": "HELPDESK",
+      "source_sheet": "Andre Raphaël",
+      "active": true
+    },
+    {
+      "name": "Beguin Benjamin",
+      "language": "FR",
+      "role": "HELPDESK",
+      "source_sheet": "Beguin Benjamin",
+      "active": true
+    },
+    {
+      "name": "Coche Nicolas",
+      "language": "FR",
+      "role": "HELPDESK",
+      "source_sheet": "Coche Nicolas",
+      "active": true
+    },
+    {
+      "name": "Dernoncourt Raphael",
+      "language": "FR",
+      "role": "HELPDESK",
+      "source_sheet": "Dernoncourt Raphael",
+      "active": true
+    },
+    {
+      "name": "Etienne Lorine",
+      "language": "FR",
+      "role": "HELPDESK",
+      "source_sheet": "Etienne Lorine",
+      "active": true
+    },
+    {
+      "name": "Libert Maverick",
+      "language": "FR",
+      "role": "HELPDESK",
+      "source_sheet": "Libert Maverick",
+      "active": true
+    },
+    {
+      "name": "Maes Erwin",
+      "language": "NL",
+      "role": "HELPDESK",
+      "source_sheet": "Maes Erwin",
+      "active": true
+    },
+    {
+      "name": "Manil Nicolas",
+      "language": "NL",
+      "role": "HELPDESK",
+      "source_sheet": "Manil Nicolas",
+      "active": true
+    },
+    {
+      "name": "Staljanssens Diederik",
+      "language": "NL",
+      "role": "HELPDESK",
+      "source_sheet": "Staljanssens Diederik",
+      "active": true
+    },
+    {
+      "name": "Vairon Mathieu",
+      "language": "FR",
+      "role": "HELPDESK",
+      "source_sheet": "Vairon Mathieu",
+      "active": true
+    },
+    {
+      "name": "Vermoesen Kristof",
+      "language": "NL",
+      "role": "HELPDESK",
+      "source_sheet": "Vermoessen Kristof",
+      "active": true
+    },
+    {
+      "name": "Nicaise Julien",
+      "language": "FR",
+      "role": null,
+      "source_sheet": "Nicaise Julien",
+      "active": true
+    }
+  ],
+  "assignments": [
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-05",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-07",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-12",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-14",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-19",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-21",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-26",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-27",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-28",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Bolen Christophe",
+      "date": "2027-01-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-06",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-07",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-08",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-13",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-14",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-15",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-20",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-22",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-27",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-28",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-01-29",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-01",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-02",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-03",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-05",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-09",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-10",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-12",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-16",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-17",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-19",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-23",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-24",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-02-26",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-01",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-02",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-03",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-05",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-09",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-10",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-12",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-16",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-17",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-19",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-23",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-24",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-26",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-30",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-03-31",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-04-01",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vlaeminck Marnix",
+      "date": "2027-04-02",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Andre Raphaël",
+      "date": "2027-01-04",
+      "code": "H"
+    },
+    {
+      "technician_name": "Andre Raphaël",
+      "date": "2027-01-05",
+      "code": "H"
+    },
+    {
+      "technician_name": "Andre Raphaël",
+      "date": "2027-01-06",
+      "code": "H"
+    },
+    {
+      "technician_name": "Andre Raphaël",
+      "date": "2027-01-07",
+      "code": "H"
+    },
+    {
+      "technician_name": "Andre Raphaël",
+      "date": "2027-01-08",
+      "code": "H"
+    },
+    {
+      "technician_name": "Andre Raphaël",
+      "date": "2027-01-11",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-04",
+      "code": "H"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-05",
+      "code": "H"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-06",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-07",
+      "code": "H"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-08",
+      "code": "H"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-12",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-13",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-14",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-19",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-20",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-26",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-27",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-28",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-01-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-01",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-02",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-03",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-09",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-10",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-16",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-17",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-23",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-24",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-02-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-01",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-02",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-03",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-08",
+      "code": "H"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-09",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-10",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-16",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-17",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-23",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-24",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-26",
+      "code": "H"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-30",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-03-31",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-01",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-02",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-06",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-07",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-09",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-13",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-14",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-16",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-20",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-21",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-23",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-27",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-28",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-04-30",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-03",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-04",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-05",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-07",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-10",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-11",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-12",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-14",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-18",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-19",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-24",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-25",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-26",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-27",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-28",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-05-31",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-01",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-02",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-03",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-07",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-08",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-09",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-10",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-14",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-15",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-16",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-17",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-22",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-23",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-24",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-28",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-29",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-06-30",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-01",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-02",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-06",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-07",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-09",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-13",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-14",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-16",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-20",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-23",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-27",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-28",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-07-30",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-02",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-03",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-04",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-09",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-10",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-11",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-16",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-17",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-18",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-23",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-24",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-25",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-27",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-30",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-08-31",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-01",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-02",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-03",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-07",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-08",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-09",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-10",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-14",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-15",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-16",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-17",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-21",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-22",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-23",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-24",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-27",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-28",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-29",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-09-30",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-01",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-05",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-06",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-07",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-12",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-13",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-14",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-19",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-20",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-26",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-27",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-28",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-10-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-02",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-03",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-09",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-10",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-16",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-17",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-23",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-24",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-11-30",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-01",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-02",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-03",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-07",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-08",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-09",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-10",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-14",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-15",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-16",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-17",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-21",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-22",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-23",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-24",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Beguin Benjamin",
+      "date": "2027-12-29",
+      "code": "PT"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-04",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-07",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-11",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-13",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-18",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-01-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-01",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-02",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-03",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-15",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-16",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-17",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Coche Nicolas",
+      "date": "2027-02-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-05",
+      "code": "ALL"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-06",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-07",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-12",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-13",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-14",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-19",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-20",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-26",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-27",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-28",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Dernoncourt Raphael",
+      "date": "2027-01-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-06",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-07",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-08",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-13",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-14",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-15",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-20",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-22",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-27",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-28",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Etienne Lorine",
+      "date": "2027-01-29",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-04",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-05",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-07",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-11",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-12",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-14",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-18",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-19",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-25",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-26",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-27",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-28",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Libert Maverick",
+      "date": "2027-01-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-07",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-08",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-14",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-15",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-21",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-22",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-27",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-28",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Maes Erwin",
+      "date": "2027-01-29",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-04",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-07",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-08",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-12",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-14",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-19",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-21",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-25",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-27",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-28",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Manil Nicolas",
+      "date": "2027-01-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-07",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-08",
+      "code": "B"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-14",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-15",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-21",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-22",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-27",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-28",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Staljanssens Diederik",
+      "date": "2027-01-29",
+      "code": "PM"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-04",
+      "code": "H"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-05",
+      "code": "H"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-06",
+      "code": "H"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-07",
+      "code": "H"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-08",
+      "code": "H"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-12",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-13",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-14",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-15",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-19",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-20",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-21",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-22",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-26",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-27",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-28",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vairon Mathieu",
+      "date": "2027-01-29",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-04",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-05",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-06",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-07",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-08",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-11",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-12",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-13",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-14",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-15",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-18",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-19",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-20",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-21",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-22",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-25",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-26",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-27",
+      "code": "TW"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-28",
+      "code": "AM"
+    },
+    {
+      "technician_name": "Vermoesen Kristof",
+      "date": "2027-01-29",
+      "code": "AM"
+    }
+  ],
+  "holidays": [
+    "2027-01-01",
+    "2027-03-28",
+    "2027-03-29",
+    "2027-05-01",
+    "2027-05-06",
+    "2027-05-16",
+    "2027-05-17",
+    "2027-07-21",
+    "2027-08-15",
+    "2027-11-01",
+    "2027-11-11",
+    "2027-12-25"
+  ],
+  "assignment_codes": [
+    {
+      "code": "AM",
+      "label": "Permanence matin",
+      "counts_as_duty": true
+    },
+    {
+      "code": "PM",
+      "label": "Permanence après-midi",
+      "counts_as_duty": true
+    },
+    {
+      "code": "ALL",
+      "label": "Journée complète",
+      "counts_as_duty": true
+    },
+    {
+      "code": "TW",
+      "label": "Télétravail",
+      "counts_as_duty": false
+    },
+    {
+      "code": "N",
+      "label": "Nouvelle entrée",
+      "counts_as_duty": false
+    },
+    {
+      "code": "PT",
+      "label": "Temps partiel",
+      "counts_as_duty": false
+    },
+    {
+      "code": "H",
+      "label": "Congé",
+      "counts_as_duty": false
+    },
+    {
+      "code": "B",
+      "label": "Bruxelles",
+      "counts_as_duty": false
+    },
+    {
+      "code": "M",
+      "label": "Maladie",
+      "counts_as_duty": false
+    },
+    {
+      "code": "S",
+      "label": "Syndicat",
+      "counts_as_duty": false
+    },
+    {
+      "code": "TR",
+      "label": "Formation",
+      "counts_as_duty": false
+    },
+    {
+      "code": "R",
+      "label": "Régie",
+      "counts_as_duty": false
+    }
+  ]
+}
